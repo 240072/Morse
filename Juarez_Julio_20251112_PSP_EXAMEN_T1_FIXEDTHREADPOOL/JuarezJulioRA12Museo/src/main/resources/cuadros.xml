@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cuadrosNuevos>
+
+    <cuadro>
+        <titulo>El sueño de la razón produce monstruos</titulo>
+        <anio_creacion>1799</anio_creacion>
+        <tecnica>Aguafuerte y aguatinta</tecnica>
+        <autor_referencia>Francisco de Goya</autor_referencia>
+        <museo_referencia>Museo Comarcal del Gállego</museo_referencia>
+    </cuadro>
+
+    <cuadro>
+        <titulo>La mujer que llora</titulo>
+        <anio_creacion>2027</anio_creacion>
+        <tecnica>Óleo sobre lienzo</tecnica>
+        <autor_referencia>Pablo Picasso</autor_referencia>
+        <museo_referencia>Museo Nacional Centro de Arte Reina Sofía</museo_referencia>
+    </cuadro>
+
+    <cuadro>
+        <titulo>Retrato de mi padre</titulo>
+        <anio_creacion>1925</anio_creacion>
+        <tecnica>Óleo sobre lienzo</tecnica>
+        <autor_referencia>Salvador Dalí</autor_referencia>
+        <museo_referencia>Teatro-Museo Dalí</museo_referencia>
+    </cuadro>
+
+    <cuadro>
+        <titulo>Retrato ecuestre de Felipe IV</titulo>
+        <anio_creacion>1635</anio_creacion>
+        <tecnica>Óleo sobre lienzo</tecnica>
+        <autor_referencia>Diego Velázquez</autor_referencia>
+        <museo_referencia>Museo Nacional del Prado</museo_referencia>
+    </cuadro>
+
+</cuadrosNuevos>

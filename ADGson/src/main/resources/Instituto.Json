@@ -1,0 +1,53 @@
+{
+  "centroEducativo": "IES Tecnológico Avanzado",
+  "cursoAcademico": "2025/2026",
+  "estudiantes": [
+    {
+      "idEstudiante": 101,
+      "nombre": "Ana García",
+      "email": "ana.garcia@ies.es",
+      "activo": true,
+      "asignaturasMatriculadas": [
+        {
+          "nombreAsignatura": "Acceso a Datos",
+          "codigo": "AD",
+          "creditos": 6,
+          "notaFinal": 8.5
+        },
+        {
+          "nombreAsignatura": "Desarrollo de Interfaces",
+          "codigo": "DI",
+          "creditos": 6,
+          "notaFinal": 7.2
+        }
+      ]
+    },
+    {
+      "idEstudiante": 102,
+      "nombre": "Luis Pérez",
+      "email": "luis.perez@ies.es",
+      "activo": true,
+      "asignaturasMatriculadas": [
+        {
+          "nombreAsignatura": "Acceso a Datos",
+          "codigo": "AD",
+          "creditos": 6,
+          "notaFinal": 6.0
+        },
+        {
+          "nombreAsignatura": "Sistemas de Gestión Empresarial",
+          "codigo": "SGE",
+          "creditos": 4,
+          "notaFinal": 9.1
+        }
+      ]
+    },
+    {
+      "idEstudiante": 103,
+      "nombre": "Marta Soto",
+      "email": "marta.soto@ies.es",
+      "activo": false,
+      "asignaturasMatriculadas": []
+    }
+  ]
+}

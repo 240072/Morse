@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "204417728095",
+    "project_id": "gestionies-33707",
+    "storage_bucket": "gestionies-33707.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:204417728095:android:7fdad8cd2a7926eb5c25ea",
+        "android_client_info": {
+          "package_name": "com.iessanalberto.dam2.gestionies"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "204417728095-i6jfocn88eoh1qd2kjojsarapb4iei3j.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.iessanalberto.dam2.gestionies",
+            "certificate_hash": "809ee405e835b3c9a08391f09166c5ea4740e264"
+          }
+        },
+        {
+          "client_id": "204417728095-jnpbm98f7h4mofa8ddf2frc67ltf7l63.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCE5F_lZMvQMuWDGIdzsJe3OUYUFfJ6lQ4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "204417728095-jnpbm98f7h4mofa8ddf2frc67ltf7l63.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
