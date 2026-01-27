@@ -25,8 +25,6 @@
  Semaphore, usando cualquiera de las técnicas vistas en clase.
  */
 
-
-import java.util.ArrayList;
 import java.util.concurrent.*;
 
 public class TraductorMorse {
@@ -72,6 +70,7 @@ public class TraductorMorse {
 
     // Atributos de clase.
     volatile Buzon a_Buzon = new Buzon();   // Objeto para intercambio de mensajes.
+
     static void main() {
 
         TraductorMorse l_Aplicacion = new TraductorMorse();
@@ -88,14 +87,10 @@ public class TraductorMorse {
 
 }   // TraductorMorse
 
-
-
 class Productor implements Runnable
 {
-
     private Buzon a_Buzon = null;
     private String[] a_PalabrasTraducir = null;
-
 
     public  Productor(Buzon p_Buzon)
     {
@@ -125,24 +120,24 @@ class Productor implements Runnable
         System.out.println("Productor");
     }   //run()
 
-}   // Buscador
-
-
-
+}   // Productor
 
 class Traductor implements Runnable
 {
+    MorseAudio l_Reproductor = new MorseAudio();
     private Buzon a_Buzon = null;
 
     public Traductor (Buzon p_Buzon)
     {
         a_Buzon = p_Buzon;
-    }   // Traductor()
+    }
+    // Traductor()
 
     @Override
     public void run()
     {
         String l_Palabra = "";
+        String l_PalabraTraducida = null;
         while(l_Palabra!=null)
         {
             a_Buzon.adquirir(1);
@@ -151,19 +146,39 @@ class Traductor implements Runnable
             {
                 l_Palabra=a_Buzon.getPalabraActual();
                 if (l_Palabra!=null){
-                System.out.println(l_Palabra + "");}
+                l_PalabraTraducida = traduccionMorse(l_Palabra);
+                System.out.println(l_Palabra + " -> " + l_PalabraTraducida);
+                l_Reproductor.reproducirAudioMorse(l_PalabraTraducida);
+                l_Reproductor.silencio("PALABRA");
+                }
                 a_Buzon.CambioTurno();
             }
             a_Buzon.liberar(1);
         }
-
         System.out.println("Traductor");
     }    // run()
 
-}   // Impresor
+    public String traduccionMorse(String p_PalabraTraducir)
+    {
+        int l_IndiceLetra = 0;
+        int l_IndiceAbecedario = 0;
+        char l_Letra = 0;
+        String l_PalabraTraducida="";
+        int l_Indice =0;
 
+        while (l_Indice<p_PalabraTraducir.length())
+        {
+            l_Letra= p_PalabraTraducir.charAt(l_Indice++);
+            if (TraductorMorse.ABECEDARIO.indexOf(l_Letra)!=-1){
+                l_PalabraTraducida += TraductorMorse.ABECEDARIO_MORSE[TraductorMorse.ABECEDARIO.indexOf(l_Letra)] + " ";// Dejamos un espacio en blanco para que al traducir nos queden las letras separadas
+            }else{
+                System.out.println("ERROR: El carácter " + l_Letra + " no se puede traducir");
+            }
+        }
+        return(l_PalabraTraducida);
+    }
 
-
+}   // Traductor
 
 class Buzon
 {
@@ -201,6 +216,5 @@ class Buzon
     {
        return this.a_PalabraActual;
     }
-
 
 }   // Buzon
